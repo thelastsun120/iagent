@@ -1,0 +1,11 @@
+[project]
+name = "ch3"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "langchain-core>=1.9.1",
+    "langchain-openai>=1.8.7",
+    "langgraph>=0.2",
+]
